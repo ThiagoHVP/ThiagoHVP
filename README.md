@@ -1,16 +1,110 @@
-## Hi there 👋
+<h1 align="center">Olá, eu sou Thiago 👋</h1>
 
-<!--
-**ThiagoHVP/ThiagoHVP** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+☕ Estudando Java • 🧱 Aprendendo Engenharia de Software • 🚀 Construindo meu portfólio
+</p>
 
-Here are some ideas to get you started:
+## 🚀 Desenvolvedor em formação | Java Back-End
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Atualmente estou construindo uma base sólida em Engenharia de Software, com foco em desenvolvimento Back-End utilizando Java e tecnologias do ecossistema Java.
+
+Minha jornada começou pelo estudo de lógica de programação e resolução de problemas. Agora estou avançando para o desenvolvimento profissional de software por meio de uma trilha estruturada de aprendizado, prática e construção de projetos.
+
+## 🎯 Objetivo
+
+Desenvolver aplicações robustas, escaláveis e bem estruturadas, aplicando boas práticas de programação, arquitetura de software e desenvolvimento moderno.
+
+## 📚 Minha trilha de aprendizado
+
+- ✅ Lógica de Programação
+- 🔄 Java
+- 🔄 Orientação a Objetos
+- 🔄 Git & GitHub
+- ⏳ SQL
+- ⏳ PostgreSQL
+- ⏳ HTTP | REST | APIs
+- ⏳ Spring Boot
+- ⏳ Testes e Segurança
+- ⏳ Docker | Linux | CI/CD
+- ⏳ Cloud Computing
+- ⏳ JavaScript
+- ⏳ TypeScript
+- ⏳ HTML & CSS
+- ⏳ React
+- ⏳ Full Stack Development
+- ⏳ Arquitetura de Software
+
+## 🛠️ Tecnologias
+
+### Atualmente estudando
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+## 📂 Projetos
+
+Os projetos abaixo serão desenvolvidos e publicados conforme avanço nos estudos:
+
+- ☕ Fundamentos de Java
+- 🧱 Programação Orientada a Objetos
+- 📦 Collections Framework
+- ⚠️ Tratamento de Exceções
+- 🗄️ Integração com PostgreSQL
+- 🌐 APIs REST
+- 🚀 Spring Boot
+- 🔐 Autenticação e Autorização JWT
+- ✅ Testes Automatizados
+- 🐳 Docker
+- ☁️ Deploy em Cloud
+
+Novos projetos serão adicionados conforme minha evolução na trilha de aprendizado.
+
+## 📈 Em desenvolvimento
+
+Atualmente concentrado em:
+
+- Aprender Java de forma sólida
+- Desenvolver pensamento orientado a objetos
+- Fortalecer fundamentos de engenharia de software
+- Criar projetos progressivamente mais completos
+- Construir um portfólio consistente
+
+## 💡 Filosofia de aprendizado
+
+> Primeiro construir a base. Depois construir sistemas.
+
+Estou seguindo uma jornada focada em fundamentos, avançando passo a passo:
+
+Lógica
+  ↓
+Java
+  ↓
+Orientação a Objetos
+  ↓
+Git & GitHub
+  ↓
+SQL + PostgreSQL
+  ↓
+HTTP + APIs REST
+  ↓
+Spring Boot
+  ↓
+Testes + Segurança
+  ↓
+Docker + Cloud
+  ↓
+Full Stack
+  ↓
+Arquitetura de Software
+
+## 📊 GitHub Stats
+<p align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=ThiagoHVP&show_icons=true&theme=tokyonight"/>
+</p>
+
+## 📫 Contato
+
+Acompanhe minha evolução através dos projetos publicados aqui no GitHub.
+
+⭐ Cada repositório representa uma etapa da minha jornada em Engenharia de Software!
