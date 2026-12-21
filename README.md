@@ -44,9 +44,26 @@ Desenvolver aplicações robustas, escaláveis e bem estruturadas, aplicando boa
 
 ## 📂 Projetos
 
-Os projetos abaixo serão desenvolvidos e publicados conforme avanço nos estudos:
+### 📖 Lumina Books
 
-- ☕ Fundamentos de Java
+**Sistema de gerenciamento de biblioteca desenvolvido em Java.**
+
+Primeiro projeto concluído e publicado no GitHub, desenvolvido com foco na aplicação prática dos fundamentos da linguagem Java.
+
+**Funcionalidades:**
+
+- Cadastro, listagem e pesquisa de livros.
+- Empréstimo e devolução.
+- Edição e exclusão de registros.
+- Estatísticas da biblioteca.
+- Validação de entradas e tratamento de exceções.
+
+**Tecnologias:** Java, Scanner, Arrays e Git.
+
+🔗 [Acessar repositório — Lumina Books](https://github.com/ThiagoHVP/Lumina-Books)
+
+## 🚀 Próximos projetos
+
 - 🧱 Programação Orientada a Objetos
 - 📦 Collections Framework
 - ⚠️ Tratamento de Exceções
@@ -64,11 +81,11 @@ Novos projetos serão adicionados conforme minha evolução na trilha de aprendi
 
 Atualmente concentrado em:
 
-- Aprender Java de forma sólida
-- Desenvolver pensamento orientado a objetos
-- Fortalecer fundamentos de engenharia de software
-- Criar projetos progressivamente mais completos
-- Construir um portfólio consistente
+- Aprender Java de forma sólida.
+- Desenvolver pensamento orientado a objetos.
+- Fortalecer fundamentos de engenharia de software.
+- Criar projetos progressivamente mais completos.
+- Construir um portfólio consistente.
 
 ## 💡 Filosofia de aprendizado
 
@@ -99,6 +116,7 @@ Full Stack
 Arquitetura de Software
 
 ## 📊 GitHub Stats
+
 <p align="center">
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=ThiagoHVP&show_icons=true&theme=tokyonight"/>
 </p>
