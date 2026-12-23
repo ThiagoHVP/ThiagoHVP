@@ -62,6 +62,26 @@ Primeiro projeto concluído e publicado no GitHub, desenvolvido com foco na apli
 
 🔗 [Acessar repositório — Lumina Books](https://github.com/ThiagoHVP/Lumina-Books)
 
+### 🏦 Centralic Bank
+
+**Simulador bancário desenvolvido em Java, com execução pelo terminal.**
+
+Segundo projeto concluído e publicado no GitHub, desenvolvido para consolidar os fundamentos da linguagem Java e praticar regras de negócio relacionadas a operações financeiras.
+
+**Funcionalidades:**
+
+- Consulta de saldo, depósitos e saques.
+- Histórico de movimentações bancárias.
+- Estatísticas financeiras.
+- Confirmação e cancelamento de operações.
+- Validação de valores e limites financeiros.
+- Verificação de consistência financeira e integridade do extrato.
+- Interface de terminal com identidade visual Midnight Purple.
+
+**Tecnologias:** Java, Scanner, Arrays, ANSI Escape Codes e Git.
+
+🔗 [Acessar repositório — Centralic Bank](https://github.com/ThiagoHVP/CentralicBank)
+
 ## 🚀 Próximos projetos
 
 - 🧱 Programação Orientada a Objetos
