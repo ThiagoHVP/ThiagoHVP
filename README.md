@@ -1,28 +1,28 @@
 <h1 align="center">Olá, eu sou Thiago 👋</h1>
 
 <p align="center">
-☕ Estudando Java • 🧱 Aprendendo Engenharia de Software • 🚀 Construindo meu portfólio
+☕ Java Back-End • 🧱 Engenharia de Software • 🚀 Construindo meu portfólio
 </p>
 
 ## 🚀 Desenvolvedor em formação | Java Back-End
 
-Atualmente estou construindo uma base sólida em Engenharia de Software, com foco em desenvolvimento Back-End utilizando Java e tecnologias do ecossistema Java.
+Profissional com experiência em rotinas administrativas, gestão documental, controle de dados e organização de processos. Tenho conhecimento avançado em Excel, com experiência na criação de controles, relatórios e ferramentas de gestão voltadas à eficiência das atividades administrativas.
 
-Minha jornada começou pelo estudo de lógica de programação e resolução de problemas. Agora estou avançando para o desenvolvimento profissional de software por meio de uma trilha estruturada de aprendizado, prática e construção de projetos.
+Paralelamente, curso Engenharia de Software e desenvolvo projetos em Java, buscando ampliar meus conhecimentos em programação, resolução de problemas e desenvolvimento de sistemas. Neste GitHub, compartilho meus projetos, estudos e minha evolução técnica.
 
 ## 🎯 Objetivo
 
-Desenvolver aplicações robustas, escaláveis e bem estruturadas, aplicando boas práticas de programação, arquitetura de software e desenvolvimento moderno.
+Desenvolver soluções Back-End utilizando Java e seu ecossistema, aplicando fundamentos de programação, boas práticas de desenvolvimento, organização de código e, progressivamente, conceitos de arquitetura de software.
 
 ## 📚 Minha trilha de aprendizado
 
 - ✅ Lógica de Programação
-- 🔄 Java
+- ✅ Java
 - 🔄 Orientação a Objetos
-- 🔄 Git & GitHub
-- ⏳ SQL
-- ⏳ PostgreSQL
-- ⏳ HTTP | REST | APIs
+- ✅ Git & GitHub
+- 🔄 SQL
+- 🔄 PostgreSQL
+- 🔄 HTTP | REST | APIs
 - ⏳ Spring Boot
 - ⏳ Testes e Segurança
 - ⏳ Docker | Linux | CI/CD
@@ -38,9 +38,11 @@ Desenvolver aplicações robustas, escaláveis e bem estruturadas, aplicando boa
 
 ### Atualmente estudando
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=database&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![HTTP](https://img.shields.io/badge/HTTP-005C9C?style=for-the-badge)
+![REST](https://img.shields.io/badge/REST-009688?style=for-the-badge)
+![APIs](https://img.shields.io/badge/APIs-6A5ACD?style=for-the-badge)
 
 ## 📂 Projetos
 
@@ -82,6 +84,26 @@ Segundo projeto concluído e publicado no GitHub, desenvolvido para consolidar o
 
 🔗 [Acessar repositório — Centralic Bank](https://github.com/ThiagoHVP/CentralicBank)
 
+### 🌌 GeekVerse
+
+**Quiz interativo de cultura geek desenvolvido em Java, com execução pelo terminal.**
+
+Terceiro projeto concluído e publicado no GitHub, desenvolvido para aprofundar a aplicação dos fundamentos da linguagem Java, com foco em lógica de programação, organização de código, validação de dados e implementação de regras de jogo.
+
+**Funcionalidades:**
+
+- Quatro universos temáticos com perguntas de múltipla escolha.
+- Sistema de pontuação e classificação de desempenho.
+- Revisão das respostas ao final das partidas.
+- Histórico de partidas e recordes gerais e individuais.
+- Estatísticas de desempenho gerais e por universo.
+- Validação de entradas e tratamento de exceções.
+- Interface de terminal com identidade visual Cosmic Neon.
+
+**Tecnologias:** Java, Scanner, Arrays, ANSI Escape Codes e Git.
+
+🔗 [Acessar repositório — GeekVerse](https://github.com/ThiagoHVP/GeekVerse)
+
 ## 🚀 Próximos projetos
 
 - 🧱 Programação Orientada a Objetos
@@ -101,10 +123,11 @@ Novos projetos serão adicionados conforme minha evolução na trilha de aprendi
 
 Atualmente concentrado em:
 
-- Aprender Java de forma sólida.
+- Aprofundar meus conhecimentos em Java e seu ecossistema.
 - Desenvolver pensamento orientado a objetos.
 - Fortalecer fundamentos de engenharia de software.
-- Criar projetos progressivamente mais completos.
+- Estudar bancos de dados relacionais e desenvolvimento de APIs.
+- Desenvolver projetos progressivamente mais completos, aplicando os conhecimentos adquiridos em cada etapa da trilha.
 - Construir um portfólio consistente.
 
 ## 💡 Filosofia de aprendizado
@@ -138,7 +161,7 @@ Arquitetura de Software
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=ThiagoHVP&show_icons=true&theme=tokyonight"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ThiagoHVP&theme=tokyonight" alt="Resumo do perfil GitHub de Thiago"/>
 </p>
 
 ## 📫 Contato
